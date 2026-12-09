@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Roshani Patil</h1>
 
 <h3 align="center">
-💻 Computer Science Engineering Student | Java Developer | Android Developer | Full Stack Developer
+💻 Computer Engineering Student | Java Developer | Backend Developer | Aspiring SDE
 </h3>
 
 <p align="center">
@@ -11,9 +11,6 @@ Passionate about building scalable software, solving real-world problems, and co
 ---
 
 # 👩‍💻 About Me
-
-
-## 👩‍💻 About Me
 
 - 🎓 B.Tech Computer Engineering Student at JSPM's RSCOE, Pune
 - ☕ Passionate about Java Programming and Backend Development
@@ -42,9 +39,6 @@ Passionate about building scalable software, solving real-world problems, and co
 # 💻 Tech Stack
 
 <p align="left">
-
-
-## 💻 Tech Stack
 
 ### 👩‍💻 Programming Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
